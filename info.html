@@ -1,0 +1,27 @@
+<html>
+    <body>
+        <h1 style="text-align: center;color:red">Display Details</h1>
+        <center>
+            <b>Enter Name : </b><input type="text" style="height: 40px;" id="name"><br><br>
+             <b>Enter Age : </b><input type="number" style="height: 40px;" id="age"><br><br>
+              <b>Enter Location : </b><input type="text" style="height: 40px;" id="location"><br><br>
+
+              <button onclick="memo()">Submit</button><br><br>
+              <div id="result"></div>
+        </center>
+        <script>
+            function memo()
+            {
+                let name=document.getElementById('name').value;
+                let age=parseInt(document.getElementById('age').value);
+                let location=document.getElementById('location').value;
+                let result='';
+
+                result += `<h3> Name : ${name} - Age : ${age} - Location : ${location} </h3>`;
+
+                document.getElementById('result').innerHTML +=result + '<br>';
+
+            }
+        </script>
+    </body>
+</html>
